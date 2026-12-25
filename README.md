@@ -30,11 +30,24 @@ and production deployment, with an emphasis on the reasoning behind architectura
 
 <br clear="all">
 
+## Research
+
+- **[Hardness Over Hope](https://arielelevy.github.io/hardness-over-hope/)** (draft, December 2026). A policy written
+  as code around a language model: when to admit a request, which way of organizing the model calls to choose, and when
+  to believe an answer or stay silent. PDF in [English](https://arielelevy.github.io/hardness-over-hope/paper-en.pdf)
+  and [Spanish](https://arielelevy.github.io/hardness-over-hope/paper.pdf).
+- **[The lower-bound problem for regular induced subgraphs of type-based random graphs](https://arxiv.org/abs/2608.08169)**
+  (arXiv preprint, August 2026).
+- **[Erdős Problem #82](https://github.com/arielelevy/erdos-82)**. Working notes written with AI agents. The problem was
+  solved by others in December 2026; the repository recompiles their Lean proof, trims it and records what we tried,
+  including what failed. Not peer reviewed.
+
 ## Selected projects
 
 | Project | What I built | Engineering focus |
 |---|---|---|
-| [Lienzo](https://github.com/arielelevy/lienzo-doc) | A software factory with coding agents. A coordinator distributes work across Claude Code, Codex and other sessions, receives reports and checks the results. | Multi-agent coordination, process integration, WebSockets, project memory and evidence-backed delivery. [Architecture](https://arquitectura-lienzo.ariel-e-levy.chatgpt.site/). |
+| [Lienzo](https://github.com/arielelevy/lienzo-doc) | A software factory with coding agents. A coordinator distributes work across Claude Code, Codex, Kiro and other sessions, on one or more PCs. Reports come back, get verified and end in a commit. | Multi-agent coordination, process integration, WebSockets, project memory and evidence-backed delivery. [Architecture](https://arquitectura-lienzo.ariel-e-levy.chatgpt.site/). |
+| [Teselena](https://teselena.com) | AI-native products that each take care of a single task and work alongside the management system (ERP) a company already uses, starting with agriculture. Current demos use fictitious data. | Task-focused product design, AI agents and a person who closes the task. |
 | [openSeec](https://github.com/arielelevy/openseec-doc) | Repository security analysis combining local detection engines, scan history and optional AI investigation. | SAST, secrets and dependency analysis, tool provenance, explicit coverage and isolation from the code being scanned. |
 | [chesstudia](https://github.com/arielelevy/chesstudia-doc) | A chess study platform connecting game analysis, source-backed explanations, training and spaced repetition. | React, FastAPI, PostgreSQL, hybrid and positional RAG, deterministic engine validation and Azure deployment. [Architecture](https://github.com/arielelevy/chesstudia-doc/blob/main/docs/arquitectura.md). |
 | [FDD for AI coding agents](https://github.com/arielelevy/fdd) | A development workflow with one feature card, a living domain map, milestones and file ownership. | Session continuity, explicit scope and evidence before integration. |
